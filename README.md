@@ -2,9 +2,9 @@
 
 ## 1. Thông tin cá nhân
 
-- **MHV:** 2A202601374
-- **Họ tên:** Đoàn Văn Tuyền
-- **Nhóm:** thành viên : Dương Quang Huy
+- **MHV:** 2A202601346
+- **Họ tên:**  Dương Quang Huy
+- **Nhóm:** thành viên : Đoàn Văn Tuyền
 - **Case đã chọn:** Case A
 
 ---
